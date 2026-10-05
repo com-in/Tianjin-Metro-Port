@@ -1,18 +1,11 @@
 plugins {
     id "java"
     id "de.undercouch.download" version "4.1.2"
-    id "io.github.pacifistmc.forgix" version "1.2.9"
     id "maven-publish"
 }
 
 group "ziyue.tjmetro"
 version mod_version + "+" + minecraft_version
-
-forgix {
-    group = "ziyue.tjmetro"
-    mergedJarName = "Tianjin-Metro-" + version + ".jar"
-    outputDir = "build"
-}
 
 subprojects {
     apply plugin: "java"
@@ -74,18 +67,12 @@ subprojects {
                     "version": mod_version
             )
         }
-
-        filesMatching("fabric.mod.json") {
-            expand(
-                    "version": mod_version,
-                    "minecraft_version": minecraft_version
-            )
-        }
     }
 }
 
 subprojects {
     tasks.register('buildJar', Jar) {
+        archiveFileName = "${archives_base_name}-${loader_name}.jar"
         from sourceSets.main.output
     }
 

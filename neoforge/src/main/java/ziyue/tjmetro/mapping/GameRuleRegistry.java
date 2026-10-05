@@ -1,0 +1,31 @@
+package ziyue.tjmetro.mapping;
+
+import net.minecraft.world.level.GameRules;
+import ziyue.tjmetro.neoforge.mixin.GameRuleBooleanAccessor;
+import ziyue.tjmetro.neoforge.mixin.GameRuleIntegerAccessor;
+
+/**
+ * @since 1.0.0-beta-2
+ */
+public class GameRuleRegistry
+{
+    /**
+     * Creates a boolean gamerule.
+     *
+     * @author ZiYueCommentary
+     * @since 1.0.0-beta-2
+     */
+    public static BooleanGameRule registerBoolean(String name, boolean defaultValue) {
+        return new BooleanGameRule(GameRules.register(name, GameRules.Category.MISC, GameRuleBooleanAccessor.invokeCreate(defaultValue)));
+    }
+
+    /**
+     * Creates an integer gamerule.
+     *
+     * @author ZiYueCommentary
+     * @since 1.1.0
+     */
+    public static IntegerGameRule registerInteger(String name, int defaultValue) {
+        return new IntegerGameRule(GameRules.register(name, GameRules.Category.MISC, GameRuleIntegerAccessor.invokeCreate(defaultValue)));
+    }
+}

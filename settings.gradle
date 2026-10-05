@@ -16,8 +16,7 @@ plugins {
 	id "com.gradle.develocity" version "3.18.1"
 }
 
-include ("fabric")
-include ("forge")
+include ("neoforge")
 
 rootProject.name = "Tianjin-Metro"
 

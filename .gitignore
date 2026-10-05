@@ -29,14 +29,13 @@ bin/
 
 *.DS_Store
 
-# fabric
+# run dirs
 
-fabric/run/
 run/
-forge/run
+neoforge/run
 
 !en_us.json
-/forge/src/main/java/ziyue/centralconfig/
+/neoforge/src/main/java/ziyue/centralconfig/
 
 # trae
 .trae/
