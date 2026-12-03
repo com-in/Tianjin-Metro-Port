@@ -5,16 +5,17 @@
     "compatibilityLevel": "JAVA_21",
     "mixins": [
         "BlockRailwaySignPoleMixin",
-        "CustomResourceLoaderMixin",
-        "DynamicTextureCacheMixin",
-        "RenderVehiclesMixin",
-        "RouteMapGeneratorMixin",
-        "VehicleResourceMixin"
+        "VehicleResourceMixin",
+        "TicketSystemMixin"
     ],
     "injectors": {
         "defaultRequire": 1
     },
     "client": [
+        "CustomResourceLoaderMixin",
+        "DynamicTextureCacheMixin",
+        "RenderVehiclesMixin",
+        "RouteMapGeneratorMixin",
         "DynamicVehicleModelMixin",
         "EditRouteScreenMixin",
         "RailwaySignScreenMixin",

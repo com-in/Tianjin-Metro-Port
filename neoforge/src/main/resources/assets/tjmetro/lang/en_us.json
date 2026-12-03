@@ -213,6 +213,14 @@
     "tooltip.tjmetro.smoke_alarm": "Detects fire and smokes in a range and emits a redstone signal. You can change the range in game rule.",
     "tooltip.tjmetro.railway_sign_wall": "You can place it on the ground. Use Wrench or Brush to open its settings; sneak + Wrench switches the font.",
     "tooltip.tjmetro.disable_filters": "You can't open config screen from the tab too.",
+    "block.tjmetro.ticket_barrier_outbound_transfer_exit": "Ticket Barrier (Outbound Transfer)",
+    "block.tjmetro.railway_sign_single": "Railway Sign (Single)",
+    "gui.tjmetro.outbound_transfer_exit": "Outbound transfer - valid in 10min",
+    "gui.tjmetro.outbound_transfer_success": "Outbound transfer - continue previous journey",
+    "gui.tjmetro.outbound_transfer_expired": "Entered %s - outbound transfer expired - last cost: $%s",
+    "gui.tjmetro.outbound_transfer_invalid": "Entered %s - outbound transfer failed - last cost: $%s",
+    "tooltip.tjmetro.outbound_transfer": "Interchange outside the fare zone, without ending current journey.",
+    "tooltip.tjmetro.railway_sign_single": "Using Clock Pole to extend its pole.",
 
     "footer.tjmetro.sources": "Wanna see the source code?",
     "footer.tjmetro.contributors": "Tianjin Metro is a community work, click here to see contributors!",
@@ -240,5 +248,7 @@
     "gamerule.preventBlockFalling": "Prevent Block Falling",
     "gamerule.preventBlockFalling.description": "Prevent blocks to fall, such as sands and anvils. This rule was added by Tianjin Metro mod.",
     "gamerule.playerDetectRange": "Player Detect Range",
-    "gamerule.playerDetectRange.description": "The detection radius of Player Detector. This rule was added by Tianjin Metro mod."
+    "gamerule.playerDetectRange.description": "The detection radius of Player Detector. This rule was added by Tianjin Metro mod.",
+    "block.tjmetro.ticket_barrier_outbound_transfer_tianjin": "Ticket Barrier (Outbound Transfer, Tianjin)",
+    "gui.tjmetro.outbound_no_journey": "Can't find journey record - outbound transfer failed"
 }

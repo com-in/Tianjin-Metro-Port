@@ -144,6 +144,15 @@ public final class ClientPacketHelper
         });
     }
 
+    public static void openRailwaySignSingleScreen(BlockPos blockPos, int index) {
+        if (index < 0 || index > 1) return;
+        getBlockEntity(blockPos, blockEntity -> {
+            if (blockEntity instanceof BlockRailwaySignSingle.BlockEntity) {
+                openScreen(new RailwaySignSingleScreen(blockPos, index), screen -> screen instanceof RailwaySignSingleScreen);
+            }
+        });
+    }
+
     public static void openScreen(Screen screenExtension, Predicate<Screen> isInstance) {
         final Minecraft minecraftClient = Minecraft.getInstance();
         if (minecraftClient.screen == null || !isInstance.test(minecraftClient.screen)) {
